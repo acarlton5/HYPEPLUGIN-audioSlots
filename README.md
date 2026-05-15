@@ -23,9 +23,9 @@ No bar widget is required.
 ## IPC Commands
 
 ```bash
-dms ipc audioOutputs toggle
-dms ipc audioInputs toggle
-dms ipc audioAppMute toggle
+hype ipc audioOutputs toggle
+hype ipc audioInputs toggle
+hype ipc audioAppMute toggle
 ```
 
 ## Manual Installation
@@ -35,7 +35,7 @@ git clone https://github.com/lpv11/dms-audio-slots.git ~/.config/DankMaterialShe
 ```
 
 In Settings -> Plugins click Scan, then enable the plugin.
-Restart dms with `dms restart` or from DMS power menu if it does not load.
+Restart dms with `hype restart` or from DMS power menu if it does not load.
 
 ## Settings
 

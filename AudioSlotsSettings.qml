@@ -217,7 +217,7 @@ PluginSettings {
 
             StyledText {
                 width: parent.width
-                text: "dms ipc audioOutputs toggle"
+                text: "hype ipc audioOutputs toggle"
                 font.pixelSize: Theme.fontSizeMedium
                 font.family: "monospace"
                 color: Theme.surfaceText
@@ -226,7 +226,7 @@ PluginSettings {
 
             StyledText {
                 width: parent.width
-                text: "dms ipc audioInputs toggle"
+                text: "hype ipc audioInputs toggle"
                 font.pixelSize: Theme.fontSizeMedium
                 font.family: "monospace"
                 color: Theme.surfaceText
@@ -235,7 +235,7 @@ PluginSettings {
 
             StyledText {
                 width: parent.width
-                text: "dms ipc audioAppMute toggle"
+                text: "hype ipc audioAppMute toggle"
                 font.pixelSize: Theme.fontSizeMedium
                 font.family: "monospace"
                 color: Theme.surfaceText
